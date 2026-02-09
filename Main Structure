@@ -1,0 +1,14 @@
+your-business-website/
+├─ index.html
+├─ assets/
+│  ├─ css/
+│  │  └─ styles.css
+│  ├─ js/
+│  │  └─ main.js
+│  └─ img/
+│     └─ og-image.png   (optional)
+├─ 404.html
+├─ README.md
+└─ .github/
+   └─ workflows/
+      └─ pages.yml
